@@ -1,6 +1,5 @@
 import React from 'react';
-
-
+import gymImage from './assets/images/Gym1.PNG'
 
 const PRODUCT_NAME = 'ProGym Manager'; 
 const TAGLINE = 'Simple. Fast. Reliable gym management for owners and staff.';
@@ -104,9 +103,9 @@ function Hero() {
           </ul>
         </div>
         <div className="md:w-1/2">
-          <div className="bg-surface-2 border rounded-lg p-4">
-            <div className="text-sm text-gray-500 mb-2">Live preview</div>
-            <div className="h-56 bg-white rounded-md border flex items-center justify-center text-gray-400">Dashboard preview (image/iframe placeholder)</div>
+          <div className="">
+            {/* <div className="text-sm text-gray-500 mb-2">Live preview</div> */}
+            <div className="h-56 bg-white rounded-md border flex items-center justify-center text-gray-400"><img src={gymImage} alt="" className='rounded-xl' /></div>
           </div>
         </div>
       </div>
