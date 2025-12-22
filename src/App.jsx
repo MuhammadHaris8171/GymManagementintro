@@ -1,5 +1,5 @@
 import React from 'react'
-import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, NavLink,useNavigate, useLocation } from 'react-router-dom'
 import FeaturesPage from './Pages/FeaturePage'
 import ContactPage from './Pages/ContactPage'
 import PricingPage from './Pages/PricingPage'
@@ -24,15 +24,18 @@ function NavBar() {
 
 
   // Mock active route - replace with your router's active route logic
-  const [activeRoute, setActiveRoute] = useState('/');
+  const navigate = useNavigate();
+const location = useLocation();
+const activeRoute = location.pathname;
+
 
   const handleNavClick = (path) => {
-    setActiveRoute(path);
-    setIsMobileMenuOpen(false);
-  };
+  navigate(path); // 🔥 ACTUAL NAVIGATION
+  setIsMobileMenuOpen(false);
+};
 
   return (
-    <header className="sticky top-0 z-50 bg-deep-charcoal/95 backdrop-blur-xl border-b border-white/10">
+    <header className="sticky top-0 z-50 bg-black backdrop-blur-xl border-b border-white/10">
       <nav className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-4">
         <div className="flex items-center justify-between">
           
