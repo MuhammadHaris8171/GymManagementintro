@@ -115,7 +115,7 @@ export default function HomePage() {
               </div>
 
               {/* Stats */}
-              <div className="flex gap-8 pt-8 border-t border-white/10">
+              {/* <div className="flex gap-8 pt-8 border-t border-white/10">
                 <div>
                   <div className="text-3xl font-bold text-white">10K+</div>
                   <div className="text-sm text-soft-gray">Active Gyms</div>
@@ -128,7 +128,7 @@ export default function HomePage() {
                   <div className="text-3xl font-bold text-white">99.9%</div>
                   <div className="text-sm text-soft-gray">Uptime</div>
                 </div>
-              </div>
+              </div> */}
             </div>
 
             {/* Right Visual Elements */}
